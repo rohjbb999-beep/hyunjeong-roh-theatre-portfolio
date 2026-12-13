@@ -27,7 +27,7 @@ export const DEFAULT_PORTFOLIO: PortfolioData = {
   upcomingHeading: 'UPCOMING',
   upcomingText: '',
   contactEmail: 'rohjbb999@gmail.com',
-  contactPhone: '+1 (303)-257-2980',
+  contactPhone: import.meta.env.MODE === 'pages' ? '' : '+1 (303)-257-2980',
   contactLocation: 'Denver, CO / South Korea',
   showPublicContactInfo: false,
   showResumeYears: false,

@@ -4,8 +4,10 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig(({mode}) => {
+  const isPages = mode === 'pages';
   return {
+    base: isPages ? './' : '/',
     plugins: [
       react(),
       tailwindcss(),
@@ -60,6 +62,17 @@ export default defineConfig(() => {
             if (fs.existsSync(distDot)) {
               fs.rmSync(distDot, {force: true});
             }
+          }
+
+          if (isPages && fs.existsSync(distSnapshotPath)) {
+            const snapshot = JSON.parse(fs.readFileSync(distSnapshotPath, 'utf8'), (_key, value) =>
+              typeof value === 'string' && value.startsWith('/portfolio-assets/') ? `.${value}` : value
+            );
+            if (!snapshot.showPublicContactInfo) {
+              delete snapshot.contactPhone;
+            }
+            fs.writeFileSync(distSnapshotPath, JSON.stringify(snapshot, null, 2));
+            fs.closeSync(fs.openSync(path.join(distDir, '.nojekyll'), 'w'));
           }
         },
       },

@@ -54,7 +54,7 @@ export async function loadSavedPortfolio(): Promise<Partial<PortfolioData> | nul
 
 export async function loadPublishedSnapshot(): Promise<Partial<PortfolioData> | null> {
   try {
-    const res = await fetch(`/portfolio-snapshot.json?t=${Date.now()}`, {
+    const res = await fetch(`${import.meta.env.BASE_URL}portfolio-snapshot.json?t=${Date.now()}`, {
       cache: 'no-store'
     });
     if (!res.ok) return null;
