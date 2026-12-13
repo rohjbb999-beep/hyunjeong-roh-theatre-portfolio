@@ -936,9 +936,22 @@
       "videoUrl": "https://youtu.be/jjWnP8N84no",
       "pressLinks": [],
       "attachments": []
+    },
+    {
+      "id": "a-mountain-becomes-a-killer-whale-at-night",
+      "title": "A Mountain Becomes a Killer Whale at Night (산은 밤이면 범고래가 된다)",
+      "playwright": "",
+      "role": "",
+      "category": "Additional",
+      "venue": "",
+      "location": "",
+      "year": "",
+      "galleryImages": [],
+      "credits": [],
+      "attachments": []
     }
   ],
   "resumePdfUrl": "/portfolio-assets/hyunjeong-roh-resume-974213a274443441.pdf",
   "resumePdfName": "Hyunjeong_Roh_Resume.pdf",
-  "snapshotVersion": 1797091433558
+  "snapshotVersion": 1797204230735
 }
