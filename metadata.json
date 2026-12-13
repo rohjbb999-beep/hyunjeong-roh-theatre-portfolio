@@ -1,0 +1,6 @@
+{
+  "name": "Hyunjeong Roh — Theatre Portfolio",
+  "description": "Stage Director & Theatre Maker MFA portfolio featuring biography, selected directing and devised works, downloadable resume PDF, and contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

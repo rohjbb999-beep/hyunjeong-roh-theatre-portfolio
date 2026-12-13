@@ -1,0 +1,944 @@
+{
+  "name": "Hyunjeong Roh",
+  "discipline": "Stage Director & Theatre Maker",
+  "location": "Denver, CO / South Korea",
+  "slideshowImages": [
+    "/portfolio-assets/slide-1-f792d2ade0642674.jpg",
+    "/portfolio-assets/slide-2-86d25fd3a76411fb.jpg",
+    "/portfolio-assets/slide-3-cc970df75637c005.jpg",
+    "/portfolio-assets/slide-4-e4e548af8c06d801.jpg",
+    "/portfolio-assets/slide-5-56905fb7ff003d6f.jpg",
+    "/portfolio-assets/slide-6-3f68f123a6690f69.jpg"
+  ],
+  "portraitUrl": "/portfolio-assets/portrait-dee119ae31e8301b.jpg",
+  "portraitZoom": 1,
+  "portraitPosX": 50,
+  "portraitPosY": 30,
+  "portraitFit": "cover",
+  "bioLead": "Roh is a Korean director and theatre maker who creates work that gives people a place to sit together with questions they usually carry alone.",
+  "bioParagraphs": [
+    "Her process begins with the audience. Before deciding how a story should look or sound, she asks what the people taking their seats might be living with: what worries them, what they are curious about, and what they may want time to consider. That desire to understand people led her to study psychology alongside theatre.",
+    "In rehearsal, Roh often starts on her feet. She builds movement with an ensemble from an image or a guiding question, discovering what bodies can communicate before deciding where words belong. Her background in scenic design draws her toward abstract and nonrealistic staging, where a gesture, a sound, or a shift in light can offer an audience a way in.",
+    "For Caryl Churchill’s What If If Only, she thought of college students facing questions about what comes next while still wondering about the choices behind them. She wanted to offer them consolation, a chance to be kinder to themselves, and a reminder that they still have some say in what happens next.",
+    "Roh’s work spans Korea and the United States. Her devised pieces include Shim-Cheong, inspired by a Korean folktale and Pina Bausch, and It’s Coming, created with three actors, which uses the seven stages of grief to explore the varied emotional responses people have to death. At the Korea National Theatre Festival, she designed the set for Seven Buttons and served as art director for A Mountain Becomes a Killer Whale at Night.",
+    "Fluent in Korean and English, Roh also values learning each collaborator’s own language. Rather than expecting teammates to adapt to the way she talks, she listens to how each person describes the work and communicates with them in terms that make sense to them, giving them room to make discoveries of their own. She holds a B.A. in Theatre and Psychology from the University of Denver, with Theatre Distinction in Directing."
+  ],
+  "showUpcoming": false,
+  "upcomingHeading": "UPCOMING",
+  "upcomingText": "",
+  "contactEmail": "rohjbb999@gmail.com",
+  "contactPhone": "+1 (303)-257-2980",
+  "contactLocation": "Denver, CO / South Korea",
+  "showPublicContactInfo": false,
+  "showResumeYears": false,
+  "websiteNote": "Thank you for visiting. Please feel free to reach out with any questions, collaboration ideas, or simply a hello. I’d be glad to hear from you and look forward to connecting.",
+  "directingCredits": [
+    {
+      "id": "dir-1",
+      "production": "What If If Only",
+      "playwright": "by Caryl Churchill",
+      "role": "Director",
+      "company": "University of Denver",
+      "year": "2026"
+    }
+  ],
+  "assistantCredits": [
+    {
+      "id": "asst-1",
+      "production": "Everybody",
+      "playwright": "by Branden Jacobs-Jenkins",
+      "role": "Assistant Director & Dramaturg",
+      "director": "dir. Gregory Ungar",
+      "company": "University of Denver",
+      "year": "2025"
+    },
+    {
+      "id": "asst-2",
+      "production": "The Moors",
+      "playwright": "by Jen Silverman",
+      "role": "Assistant Director",
+      "director": "dir. Anne Penner",
+      "company": "University of Denver",
+      "year": "2025"
+    },
+    {
+      "id": "asst-3",
+      "production": "Where's the Little Prince?*",
+      "playwright": "by Seungyou Ko",
+      "role": "Associate Director &\nArt Director",
+      "director": "dir. Seungyou Ko",
+      "company": "Art Space 52, South Korea",
+      "year": "2023"
+    },
+    {
+      "id": "asst-4",
+      "production": "The Untact-age Invites*",
+      "playwright": "by Daeyoung Hyeon",
+      "role": "Assistant Director",
+      "director": "dir. Seokmin Nam",
+      "company": "Jeju Small Theatre Festival, South Korea",
+      "year": "2022"
+    },
+    {
+      "id": "asst-5",
+      "production": "Boys and Girls: From This Place to... Well – Somewhere*",
+      "playwright": "by Seokmin Nam",
+      "role": "Assistant Director",
+      "director": "dir. Seokmin Nam",
+      "company": "Art Space 52, South Korea",
+      "year": "2021"
+    }
+  ],
+  "devisedCredits": [
+    {
+      "id": "dev-1",
+      "production": "It's Coming",
+      "role": "Creator & Director",
+      "company": "University of Denver",
+      "year": "2025"
+    },
+    {
+      "id": "dev-2",
+      "production": "Lie 101",
+      "role": "Creator, Director,\nChoreographer & Performer",
+      "company": "Branksome Hall Asia, South Korea",
+      "year": "2017"
+    },
+    {
+      "id": "dev-3",
+      "production": "Blindness",
+      "role": "Creator, Director,\nCo-Choreographer & Performer",
+      "company": "Branksome Hall Asia, South Korea",
+      "year": "2016"
+    },
+    {
+      "id": "dev-4",
+      "production": "Express Yourselves",
+      "role": "Co-Creator, Co-Director,\nCo-Writer & Performer",
+      "company": "Branksome Hall Asia, South Korea",
+      "year": "2016"
+    },
+    {
+      "id": "dev-5",
+      "production": "Shim-Cheong (심청)",
+      "role": "Creator, Director,\nCo-Choreographer & Performer",
+      "company": "Branksome Hall Asia, South Korea",
+      "year": "2015"
+    }
+  ],
+  "otherTheatreCredits": [
+    {
+      "id": "oth-1",
+      "production": "Mountain Becomes a Killer Whale at Night*",
+      "playwright": "by Seohae Hong",
+      "role": "Art Director",
+      "director": "dir. Seohae Hong",
+      "company": "Korea National Theatre Festival (2023)",
+      "year": "2023"
+    },
+    {
+      "id": "oth-2",
+      "production": "Seven Buttons*",
+      "playwright": "by Hyeokjun Jeon",
+      "role": "Scenic Designer",
+      "director": "dir. Hyeokjun Jeon",
+      "company": "Korea National Theatre Festival (2021)",
+      "year": "2021"
+    },
+    {
+      "id": "oth-3",
+      "production": "Gosari-Yukgaejang* (고사리육개장)",
+      "playwright": "by Hyeokjun Jeon",
+      "role": "Lighting Designer &\nBoard Operator",
+      "director": "dir. Hyeokjun Jeon",
+      "company": "Art Space 52, South Korea",
+      "year": "2021"
+    },
+    {
+      "id": "oth-4",
+      "production": "The Last Five Years",
+      "playwright": "by Jason Robert Brown",
+      "role": "Scenic Designer",
+      "director": "dir. Luke Sewpersaud",
+      "company": "University of Denver",
+      "year": "2025"
+    },
+    {
+      "id": "oth-5",
+      "production": "Letters Home*",
+      "playwright": "by Gabe Legg",
+      "role": "Scenic Designer",
+      "director": "dir. Cooper Atchison",
+      "company": "University of Denver",
+      "year": "2025"
+    },
+    {
+      "id": "oth-6",
+      "production": "Replace*",
+      "role": "Playwright",
+      "company": "Original 15-Minute Play",
+      "year": "2019"
+    },
+    {
+      "id": "oth-7",
+      "production": "Incarceration*",
+      "playwright": "by Hyeokjun Jeon",
+      "role": "Actor — Seonbi (선비)",
+      "director": "dir. Hyeokjun Jeon",
+      "company": "Art Space 52, South Korea",
+      "year": "2021"
+    },
+    {
+      "id": "oth-8",
+      "production": "Treatment*",
+      "playwright": "by Sumin Kim",
+      "role": "Actor — Chawon (차원)",
+      "director": "dir. Sumin Kim",
+      "company": "Art Space 52, South Korea",
+      "year": "2021"
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "degree": "B.A. in Theatre and Psychology",
+      "institution": "University of Denver",
+      "location": "Denver, CO",
+      "year": "2026",
+      "details": "Theatre Distinction in Directing"
+    }
+  ],
+  "training": [
+    {
+      "id": "trn-1",
+      "program": "Actor Movement Workshop",
+      "instructor": "Charlie Oates"
+    },
+    {
+      "id": "trn-2",
+      "program": "DU Theatre Technical Internship",
+      "instructor": "Steven McDonald (Supervisor)\nScenic Carpentry & Painting"
+    },
+    {
+      "id": "trn-3",
+      "program": "SAFD Unarmed Stage Combat",
+      "instructor": "Geoffrey Kent, Passed with Recommendation"
+    },
+    {
+      "id": "trn-4",
+      "program": "Viewpoints",
+      "instructor": "Anne Penner"
+    },
+    {
+      "id": "trn-5",
+      "program": "Larval Mask Workshop",
+      "instructor": "Alfie Boyd"
+    },
+    {
+      "id": "trn-6",
+      "program": "Suzuki Method",
+      "instructor": "Paula Mor"
+    }
+  ],
+  "skills": [
+    "Korean & English (fluent)",
+    "Ensemble Devising",
+    "Physical Theatre",
+    "Scenic Carpentry & Painting",
+    "Costume Construction",
+    "Light Hang & Focus",
+    "SketchUp",
+    "QLab",
+    "SCS",
+    "ETC Ion",
+    "Allen & Heath Sound Consoles",
+    "GarageBand"
+  ],
+  "works": [
+    {
+      "id": "work-1",
+      "title": "What If If Only",
+      "playwright": "Caryl Churchill",
+      "role": "Director",
+      "category": "Directing",
+      "venue": "University of Denver",
+      "location": "Denver, CO",
+      "year": "2026",
+      "imageUrl": "/portfolio-assets/slide-2-86d25fd3a76411fb.jpg",
+      "galleryImages": [
+        "/portfolio-assets/slide-2-86d25fd3a76411fb.jpg",
+        "/portfolio-assets/what-if-if-only-photo-2-b17f9417590bc0bf.jpg",
+        "/portfolio-assets/what-if-if-only-photo-3-b408a3fb2b4de098.jpg",
+        "/portfolio-assets/what-if-if-only-photo-4-36f20b79502f2dd1.jpg",
+        "/portfolio-assets/what-if-if-only-photo-5-1541b3782e3885b4.jpg",
+        "/portfolio-assets/what-if-if-only-photo-6-93585190c5220e73.jpg",
+        "/portfolio-assets/what-if-if-only-photo-8-0b361d9183117e5a.jpg",
+        "/portfolio-assets/what-if-if-only-photo-9-8674b6b0d29e1feb.jpg",
+        "/portfolio-assets/what-if-if-only-photo-10-9152c662ba2e61a7.jpg",
+        "/portfolio-assets/what-if-if-only-photo-11-e96103f5b15f734b.jpg",
+        "/portfolio-assets/what-if-if-only-photo-12-58e166a14d5b05d4.jpg",
+        "/portfolio-assets/what-if-if-only-photo-13-790eff93af6139d3.jpg",
+        "/portfolio-assets/what-if-if-only-photo-14-c3dc097cb8a04da1.jpg",
+        "/portfolio-assets/what-if-if-only-photo-15-680eea42a984c370.jpg",
+        "/portfolio-assets/what-if-if-only-photo-16-eb5ed9b96895a4da.jpg",
+        "/portfolio-assets/what-if-if-only-photo-17-b352a1c0b2e6675b.jpg"
+      ],
+      "synopsis": "Caryl Churchill’s haunting meditation on grief, unrealized futures, and the weight of counterfactual time.",
+      "directorNote": "Focused on rhythmic precision, stark architectural space, and the fragile boundary between internal memory and theatrical visitation.",
+      "credits": [
+        "Written by Caryl Churchill",
+        "Directed by Hyunjeong Roh",
+        "Stage Manager — Brooke Steele",
+        "Scenic Designer — Tory Welch",
+        "Costume Designer — Annie Mulvihill",
+        "Lighting Designer — Luke Sewpersaud",
+        "Sound Designer — Ruby Gregerson",
+        "Someone — Katie Hummel",
+        "Future — Sofie Henry",
+        "Present — Yessi Dursham"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=O-dKlX2hi9s",
+      "attachments": [
+        {
+          "id": "att-1797013575017-0",
+          "name": "Directing & Design Process - Selected Slides.pdf",
+          "url": "/portfolio-assets/directing-design-process-selected-slides-fe2e08d1980a3979.pdf",
+          "sizeLabel": "15.8 MB"
+        },
+        {
+          "id": "att-1797015951715-0",
+          "name": "Director's Script_1.JPG",
+          "url": "/portfolio-assets/director-s-script-1-42b4675c521b13bd.jpg",
+          "sizeLabel": "1.4 MB"
+        },
+        {
+          "id": "att-1797015951716-1",
+          "name": "Director's Script_2.JPG",
+          "url": "/portfolio-assets/director-s-script-2-7dec335bd8f5d1a9.jpg",
+          "sizeLabel": "1.4 MB"
+        },
+        {
+          "id": "att-1797015951716-2",
+          "name": "Rehearsal Note_1.JPG",
+          "url": "/portfolio-assets/rehearsal-note-1-ec254a84d224b290.jpg",
+          "sizeLabel": "645 KB"
+        },
+        {
+          "id": "att-1797015951716-3",
+          "name": "Rehearsal Note_2.JPG",
+          "url": "/portfolio-assets/rehearsal-note-2-5eaada2e702ec955.jpg",
+          "sizeLabel": "704 KB"
+        },
+        {
+          "id": "att-1797015951716-4",
+          "name": "Rehearsal Note_3.JPG",
+          "url": "/portfolio-assets/rehearsal-note-3-07bab72dfc800b7c.jpg",
+          "sizeLabel": "568 KB"
+        }
+      ],
+      "director": "",
+      "photoCredit": "RDG Photo",
+      "productionTeamCredits": [
+        "Director - Hyunjeong Roh",
+        "Stage Manager - Brooke Steele",
+        "Scenic Designer - Tory Welch",
+        "Costume Designer - Annie Mulvihill",
+        "Lighting Designer - Luke Sewpersaud",
+        "Sound Designer - Ruby Gregerson"
+      ],
+      "castCredits": [
+        "Someone - Katie Hummel",
+        "Future - Sofie Henry",
+        "Present - Yessi Dursham",
+        ""
+      ],
+      "isArchivalPlate": false,
+      "pressLinks": [],
+      "approachNote": "I directed What If If Only with college students as the main audience in mind, especially those being asked what comes next while still wondering whether they’ve made the right choices so far. I wanted to offer some consolation and leave the audience with the thought that we can still shape what happens next, even when we’re caught up in what might have been. \nIn rehearsal, I gave each character a distinct tempo, emotional temperature, and physical weight, working through how they moved, spoke, and expressed what they were feeling. I paid just as much attention to when movement and speech stopped. I used pauses, stillness, and quiet deliberately to let a thought land, hold tension, or give the audience time to feel a shift."
+    },
+    {
+      "id": "work-3",
+      "title": "Everybody",
+      "playwright": "Branden Jacobs-Jenkins",
+      "role": "Assistant Director & Dramaturg",
+      "category": "Directing",
+      "venue": "University of Denver",
+      "location": "Denver, CO",
+      "year": "2025",
+      "imageUrl": "/portfolio-assets/slide-3-cc970df75637c005.jpg",
+      "galleryImages": [
+        "/portfolio-assets/slide-3-cc970df75637c005.jpg",
+        "/portfolio-assets/everybody-photo-2-b027782d0a9cf1bb.jpg",
+        "/portfolio-assets/everybody-photo-3-c747652460354be0.jpg",
+        "/portfolio-assets/everybody-photo-4-89b4da90bf25d943.jpg",
+        "/portfolio-assets/everybody-photo-5-ce0fbe83276f9c48.jpg",
+        "/portfolio-assets/everybody-photo-6-46e80ef0cde1e6de.jpg",
+        "/portfolio-assets/everybody-photo-7-d016d23cd85a3e65.jpg",
+        "/portfolio-assets/everybody-photo-8-098f2f9bef0e2c84.jpg",
+        "/portfolio-assets/everybody-photo-9-f4a027b2bdf6a125.jpg",
+        "/portfolio-assets/everybody-photo-10-848350b253079e9d.jpg",
+        "/portfolio-assets/everybody-photo-11-b6230b31c5abad20.jpg",
+        "/portfolio-assets/everybody-photo-12-4af18a08864c25c8.jpg",
+        "/portfolio-assets/everybody-photo-13-98ed4ff940ff62f4.jpg",
+        "/portfolio-assets/everybody-photo-14-543b5a996d7ea8f1.jpg",
+        "/portfolio-assets/everybody-photo-15-a5d73d0e37706402.jpg",
+        "/portfolio-assets/everybody-photo-16-8828aaf871c9691d.jpg",
+        "/portfolio-assets/everybody-photo-18-374b3881140afbce.jpg",
+        "/portfolio-assets/everybody-photo-19-c3cae7c4b8bd8b59.jpg"
+      ],
+      "synopsis": "A contemporary riff on the fifteenth-century morality play Everyman, driven by randomized casting and existential humor.",
+      "directorNote": "Conducted dramaturgical research across four plays, compiled rehearsal journals, and supported ensemble staging and props coordination.",
+      "credits": [
+        "Directed by: Greg Ungar",
+        "Assistant Director & Dramaturg: Hyunjeong Roh",
+        "Venue: University of Denver"
+      ],
+      "videoUrl": "",
+      "attachments": [
+        {
+          "id": "att-1797014232688-0",
+          "name": "Dramaturg Presentation-Comparing Everyman&Everybody-Selected Slides.pdf",
+          "url": "/portfolio-assets/dramaturg-presentation-comparing-everyma-42117bfdf01b5425.pdf",
+          "sizeLabel": "408 KB"
+        },
+        {
+          "id": "att-1797014584656-0",
+          "name": "Reading Analysis_BJJ Plays.pdf",
+          "url": "/portfolio-assets/reading-analysis-bjj-plays-4c16bffdcd27b94d.pdf",
+          "sizeLabel": "130 KB"
+        },
+        {
+          "id": "att-1797014584656-1",
+          "name": "Reading Analysis_Morality Plays.pdf",
+          "url": "/portfolio-assets/reading-analysis-morality-plays-cfc0bd07afee44c0.pdf",
+          "sizeLabel": "117 KB"
+        },
+        {
+          "id": "att-1797014588963-0",
+          "name": "Final Reflection as Assistant Director.pdf",
+          "url": "/portfolio-assets/final-reflection-as-assistant-director-7478a479b9315067.pdf",
+          "sizeLabel": "109 KB"
+        },
+        {
+          "id": "att-1797016018793-0",
+          "name": "Rehearsal Journal_Selected.pdf",
+          "url": "/portfolio-assets/rehearsal-journal-selected-67885bd08cc851c0.pdf",
+          "sizeLabel": "74 KB"
+        }
+      ],
+      "director": "",
+      "photoCredit": "RDG Photo",
+      "productionTeamCredits": [
+        "Director - Greg Ungar",
+        "Assistant Director & Dramaturg - Hyunjeong Roh",
+        "Stage Manager - Matthew Spanton",
+        "Scene Designer - Matthew S. Crane",
+        "Costume Designer - Janice Benning Lacek",
+        "Lighting Designer - Shannon McKinney",
+        "Sound Designer - Aspen McCart",
+        "Assistant Lighting Designer - Nox Ervin",
+        "Technical Director - Joshua Swan"
+      ],
+      "castCredits": [
+        "Usher/God/Understanding - Annie Mulvihill",
+        "Death - Kolbe Maksym",
+        "Sombodies - Evie Becker, Sawyer Dunning-Zeches, Ruby Gregerson, Sofie Henry, Marleigh Hickey",
+        "Girl/Time - Madelyn Konklin",
+        "Audience Member/Love - Katie Hummel"
+      ],
+      "isArchivalPlate": false,
+      "pressLinks": [],
+      "approachNote": "As assistant director and dramaturg, I began with Everyman, the medieval morality play that Branden Jacobs-Jenkins adapted into Everybody. I read other morality plays and Jacobs-Jenkins’s An Octoroon to understand the tradition he was working from and how he makes an inherited form his own, so I could bring more intentional questions about rhythm, direct address, and emphasis into rehearsal. With the audience seated nearly in the round, I moved around the theatre during rehearsals, listening from different seats and checking sightlines so every section could hear the words and follow the action. When the lottery called the Somebodies out of the audience, I wanted it to feel as though it could have called on anyone in the room. That possibility was central to how I understood the play’s question about how we live when we know we’ll die."
+    },
+    {
+      "id": "work-1796962246334",
+      "title": "The Moors",
+      "playwright": "Jen Silverman",
+      "role": "Assistant Director",
+      "category": "Directing",
+      "venue": "University of Denver",
+      "location": "Denver, CO",
+      "year": "2025",
+      "galleryImages": [
+        "/portfolio-assets/the-moors-photo-5-665ba132f49d4d4f.jpg",
+        "/portfolio-assets/the-moors-photo-2-8e4be92805bf9146.jpg",
+        "/portfolio-assets/the-moors-photo-4-121f776e02997847.jpg",
+        "/portfolio-assets/the-moors-photo-4-8aa77a33feca2a19.jpg",
+        "/portfolio-assets/the-moors-photo-6-801ac671de970824.jpg",
+        "/portfolio-assets/the-moors-photo-7-fef1e519c30cebbc.jpg",
+        "/portfolio-assets/the-moors-photo-8-0b74b87cd560a8bd.jpg",
+        "/portfolio-assets/the-moors-photo-9-0cde4b391cc777e7.jpg",
+        "/portfolio-assets/the-moors-photo-9-72d77032d16f3dd2.jpg",
+        "/portfolio-assets/the-moors-photo-10-924ca907150e2538.jpg",
+        "/portfolio-assets/the-moors-photo-11-77ca9e35b747f57a.jpg",
+        "/portfolio-assets/the-moors-photo-12-9a35f8c157e9a017.jpg",
+        "/portfolio-assets/the-moors-photo-13-8dd27233233fa895.jpg",
+        "/portfolio-assets/the-moors-photo-14-4f39a5cf8e710bd1.jpg",
+        "/portfolio-assets/the-moors-photo-15-4b58d09c1b24aed3.jpg",
+        "/portfolio-assets/slide-5-56905fb7ff003d6f.jpg"
+      ],
+      "isArchivalPlate": false,
+      "synopsis": "",
+      "directorNote": "",
+      "credits": [],
+      "videoUrl": "",
+      "attachments": [
+        {
+          "id": "att-1797015332861-0",
+          "name": "Rehearsal Note_1.JPG",
+          "url": "/portfolio-assets/rehearsal-note-1-69d91f950b3f1273.jpg",
+          "sizeLabel": "524 KB"
+        },
+        {
+          "id": "att-1797015332862-1",
+          "name": "Rehearsal Note_2.JPG",
+          "url": "/portfolio-assets/rehearsal-note-2-b0f3f5ca1fa13a70.jpg",
+          "sizeLabel": "529 KB"
+        },
+        {
+          "id": "att-1797015332862-2",
+          "name": "Rehearsal Note_3.JPG",
+          "url": "/portfolio-assets/rehearsal-note-3-f25c9291e42118a8.jpg",
+          "sizeLabel": "580 KB"
+        },
+        {
+          "id": "att-1797015332862-3",
+          "name": "Rehearsal Note_4.JPG",
+          "url": "/portfolio-assets/rehearsal-note-4-e6790d91827b4c19.jpg",
+          "sizeLabel": "484 KB"
+        }
+      ],
+      "director": "",
+      "photoCredit": "Jamie Kraus Photography",
+      "productionTeamCredits": [
+        "Director - Anne Penner",
+        "Assistant Director - Hyunjeong Roh",
+        "Stage Manager - Matthew Spanton",
+        "Scenic Designer - Brian Mallgrave",
+        "Costume Designer - Sarah Zinn",
+        "Lighting Designer - Haley Harmann",
+        "Sound Designer - Jonathan Holt Howard",
+        "Fight Director - Sean Scrutchins",
+        "Technical Director - Joshua Swan",
+        "Dramaturg - Allie Gaty"
+      ],
+      "castCredits": [
+        "Agatha - Kate Hebert",
+        "Huldey - Ruby Gregerson",
+        "Emilie - Raquel Luna",
+        "Marjory - Chloe Benoit",
+        "The Mastiff - Cooper Atchison",
+        "A Moor-Hen - Marleigh Hickey"
+      ],
+      "pressLinks": [],
+      "imageUrl": "/portfolio-assets/the-moors-photo-5-665ba132f49d4d4f.jpg",
+      "approachNote": "As assistant director on The Moors, I paid close attention to what each character wanted, what they were trying to protect, and how those motivations shaped their behavior. In rehearsal, I focused on how those differences came through in movement, speech, and the way characters responded to one another. I was especially interested in how the small habits and distinctive gestures we developed for each character could let the audience glimpse what they wanted before they said a word."
+    },
+    {
+      "id": "work-1796962371721",
+      "title": "Where's the Little Prince?",
+      "playwright": "Seungyou Ko",
+      "role": "Associate Director & Art Director",
+      "category": "Directing",
+      "venue": "Art Space 52",
+      "location": "Jeju, South Korea",
+      "year": "2023",
+      "galleryImages": [
+        "/portfolio-assets/where-s-the-little-prince-cover-c2d6a294cf9b0a0c.jpg",
+        "/portfolio-assets/where-s-the-little-prince-photo-2-d16f85f686b25cea.jpg",
+        "/portfolio-assets/where-s-the-little-prince-photo-3-a07b47588c0dc37f.jpg",
+        "/portfolio-assets/where-s-the-little-prince-photo-4-08057f88f89fd24e.jpg",
+        "/portfolio-assets/where-s-the-little-prince-photo-5-f5faeebef064c693.jpg",
+        "/portfolio-assets/where-s-the-little-prince-photo-6-ee77f463099b8c10.jpg",
+        "/portfolio-assets/where-s-the-little-prince-photo-7-27e3f2441ea0ede1.jpg",
+        "/portfolio-assets/where-s-the-little-prince-photo-8-82fe6cc5a2fbb66e.jpg",
+        "/portfolio-assets/where-s-the-little-prince-photo-9-a08059964a76d2f7.jpg",
+        "/portfolio-assets/where-s-the-little-prince-photo-10-f687b80240721825.jpg"
+      ],
+      "isArchivalPlate": false,
+      "synopsis": "",
+      "directorNote": "",
+      "credits": [],
+      "videoUrl": "https://www.youtube.com/watch?v=tR0W71bLXAo",
+      "attachments": [],
+      "director": "",
+      "photoCredit": "",
+      "productionTeamCredits": [
+        "Director - Seungyou Ko (고승유)",
+        "Associate Director & Art Director - Hyunjeong Roh (노현정)",
+        "Music Director - Yeokyeong Jeon (전여경)",
+        "Choreographer - Bogeum Jeong (정보금)",
+        "Lighting - Hwiyeon Lee (이휘연)",
+        "Sound - Jiwon Bu (부지원)"
+      ],
+      "castCredits": [
+        "Aviator A & Other Roles - Aeran Hyeon (현애란)",
+        "Aviator B & Other Roles - Gyeongmi Kim (김경미)",
+        "Aviator C & Other Roles - Ryeona Chae (채려나)",
+        "Aviator D & Other Roles - Seungyou Ko (고승유)"
+      ],
+      "pressLinks": [],
+      "imageUrl": "/portfolio-assets/where-s-the-little-prince-cover-c2d6a294cf9b0a0c.jpg",
+      "approachNote": "The 2023 production reworked our 2022 musical adaptation of The Little Prince, for which I had worked on scenic design and sound. I returned as associate director and art director, working on the staging and visual world alongside the original music and choreography. Because the director was also performing, I often served as his eyes from the house during rehearsal. All four performers took turns playing both the Aviator and the Little Prince, with the roles shifting from scene to scene. I watched those handoffs closely and focused on making it clear who was playing whom so the audience could stay with the story."
+    },
+    {
+      "id": "work-1796962436013",
+      "title": "The Untact-age Invites",
+      "playwright": "Daeyoung Hyeon",
+      "role": "Assistant Director, Scenic Designer & Actor - B",
+      "category": "Directing",
+      "venue": "Jeju Small Theatre Festival (2022)",
+      "location": "Jeju, South Korea",
+      "year": "2022",
+      "galleryImages": [
+        "/portfolio-assets/the-untact-age-invites-photo-9-a3e594c8f11a402c.jpg",
+        "/portfolio-assets/the-untact-age-invites-photo-2-236f3a40c38237f1.jpg",
+        "/portfolio-assets/the-untact-age-invites-photo-4-f28902552c8a84d9.jpg",
+        "/portfolio-assets/the-untact-age-invites-photo-5-174a241c19b33b1f.jpg",
+        "/portfolio-assets/the-untact-age-invites-photo-6-88003adf4ddff4a9.jpg",
+        "/portfolio-assets/the-untact-age-invites-photo-7-0025df102259d145.jpg",
+        "/portfolio-assets/the-untact-age-invites-photo-8-acd2f7ae4e3a5f21.jpg",
+        "/portfolio-assets/the-untact-age-invites-photo-10-7557a5720a98845c.jpg",
+        "/portfolio-assets/the-untact-age-invites-photo-11-031497ef83d7d5a7.jpg",
+        "/portfolio-assets/the-untact-age-invites-photo-12-c4610c09a1a97ac5.jpg",
+        "/portfolio-assets/the-untact-age-invites-photo-13-d95ea65517e79e26.jpg",
+        "/portfolio-assets/slide-4-e4e548af8c06d801.jpg"
+      ],
+      "isArchivalPlate": false,
+      "synopsis": "",
+      "directorNote": "",
+      "credits": [],
+      "videoUrl": "https://www.youtube.com/watch?v=603YOI8Gp0Y",
+      "attachments": [],
+      "director": "",
+      "photoCredit": "Seokmin Nam (남석민)",
+      "productionTeamCredits": [
+        "Adapter & Director - Seokmin Nam (남석민)",
+        "Assistant Director  & Scenic Designer - Hyunjeong Roh (노현정)",
+        "Lighting Director - Minsu Park (박민수)",
+        "Sound Director - Sinji Byeon (변신지)",
+        "Technical Director - Yeongji Kang (강영지)"
+      ],
+      "castCredits": [
+        "A - Seongjong Hwangbo (황보성종)",
+        "B - Hyunjeong Roh (노현정)",
+        "1 - Suji Hong (홍수지)",
+        "2 - Yeokyeong Jeon (전여경)",
+        "3 - Jiwon Bu (부지원)",
+        "Teacher - Jinhyeok Lee (이진혁)",
+        "Commercial Queen - Hyeonsu Oh (오현수)"
+      ],
+      "pressLinks": [
+        {
+          "id": "press-1796984929316",
+          "label": "",
+          "url": "https://www.jejusori.net/news/articleView.html?idxno=334840"
+        }
+      ],
+      "imageUrl": "/portfolio-assets/the-untact-age-invites-photo-9-a3e594c8f11a402c.jpg",
+      "approachNote": "I worked on The Untact-age Invites as assistant director and contributed to the scenic design. The play imagines a dystopian society where face-to-face contact is forbidden, and I wanted the audience to feel that separation on a small stage with a minimal set. With no walls and little room to spread out, I focused on how a small shift in the distance and body position between two actors could carry real weight for characters used to communicating from separate rooms. Two weeks before opening, I also stepped into a lead role when the actor originally cast contracted COVID-19 and had to quarantine."
+    },
+    {
+      "id": "work-1796962570620",
+      "title": "Boys and Girls: From this place to… Well - Somewhere",
+      "playwright": "Seokmin Nam",
+      "role": "Assistant Director",
+      "category": "Directing",
+      "venue": "Art Space 52",
+      "location": "Jeju, South Korea",
+      "year": "2021",
+      "galleryImages": [
+        "/portfolio-assets/boys-and-girls-from-this-place-to-well-s-c32e7d28318f810d.jpg",
+        "/portfolio-assets/boys-and-girls-from-this-place-to-well-s-67ae30c2246002d8.jpg",
+        "/portfolio-assets/boys-and-girls-from-this-place-to-well-s-0cf9de5073797142.jpg",
+        "/portfolio-assets/boys-and-girls-from-this-place-to-well-s-f484543185c9fbd3.jpg",
+        "/portfolio-assets/boys-and-girls-from-this-place-to-well-s-bdcf40b81dd20119.jpg",
+        "/portfolio-assets/boys-and-girls-from-this-place-to-well-s-ee52997653b8969a.jpg",
+        "/portfolio-assets/boys-and-girls-from-this-place-to-well-s-6a6304f43130217c.jpg"
+      ],
+      "isArchivalPlate": false,
+      "synopsis": "",
+      "directorNote": "",
+      "credits": [],
+      "videoUrl": "https://youtu.be/cRufR0deB7Y?is=Hx-oIlL9b8WwkF0E",
+      "attachments": [],
+      "director": "",
+      "photoCredit": "",
+      "productionTeamCredits": [
+        "Playwright & Director - Seokmin Nam (남석민)",
+        "Assistant Director - Hyunjeong Roh (노현정)",
+        "Stage Manager - Hyeokjun Jeon (전혁준)",
+        "Sound Operator - Soyeo Kim (김소여)",
+        "Lighting Board Operator - Minsu Park (박민수)"
+      ],
+      "castCredits": [
+        "Mijin Kang (강미진)",
+        "Jiwon Bu (부지원)",
+        "Jihye Oh (오지혜)"
+      ],
+      "pressLinks": [
+        {
+          "id": "press-1796985602763",
+          "label": "",
+          "url": "https://www.jejusori.net/news/articleView.html?idxno=407745"
+        }
+      ],
+      "imageUrl": "/portfolio-assets/boys-and-girls-from-this-place-to-well-s-c32e7d28318f810d.jpg",
+      "approachNote": "As assistant director on Seokmin Nam’s original production, I worked on a piece in which much of the text is spoken directly to the audience. The performers moved between speaking as themselves, narrating, and briefly taking on fictional roles, with those shifts made visible to the audience. In rehearsal, I focused on finding variety in pace, tone, and energy across longer stretches of narration. I wanted each shift to give the audience something new to listen for while preserving the feeling that the performers were speaking directly to them."
+    },
+    {
+      "id": "work-1797019670401",
+      "title": "Blindness",
+      "playwright": "",
+      "role": "Co-Creator, Director, Choreographer, Designer & Performer",
+      "director": "",
+      "category": "Devised",
+      "venue": "Branksome Hall Asia",
+      "location": "Jeju, South Korea",
+      "year": "2016",
+      "galleryImages": [
+        "/portfolio-assets/blindness-cover-5d05d0f1918d2247.jpg"
+      ],
+      "photoCredit": "",
+      "isArchivalPlate": false,
+      "credits": [],
+      "productionTeamCredits": [
+        "Co-Creators - Hyunjeong Roh, Sunmin Tina Park. Jeongeun Christina Cho"
+      ],
+      "castCredits": [
+        "Hyunjeong Roh ",
+        "Sunmin Tina Park",
+        "Jeongeun Christina Cho"
+      ],
+      "approachNote": "I created Blindness in response to the case known in South Korea as the Cho Doo-soon case (Hope Case), in which a young girl survived sexual assault. I began with a phrase I wanted to challenge: “It’s none of my business.” Through movement, light, and sound, I wanted the audience to recognize the impulse to look away when harm seems far removed from their own lives. The question I wanted to leave them with was what allows harm to keep happening when we treat it as someone else’s concern.",
+      "videoUrl": "https://youtu.be/vm0Pas4oiuQ",
+      "pressLinks": [],
+      "attachments": [],
+      "imageUrl": "/portfolio-assets/blindness-cover-5d05d0f1918d2247.jpg"
+    },
+    {
+      "id": "work-1797087181057",
+      "title": "Dis/Comfort",
+      "playwright": "Marcos Descalzi",
+      "role": "Co-Creator & Scenic Designer",
+      "director": "Marcos Descalzi",
+      "category": "Devised",
+      "venue": "University of Denver",
+      "location": "Denver, CO",
+      "year": "2019",
+      "galleryImages": [
+        "/portfolio-assets/slide-6-3f68f123a6690f69.jpg",
+        "/portfolio-assets/dis-comfort-photo-2-c5c939191a2f0f9c.jpg",
+        "/portfolio-assets/dis-comfort-photo-3-9974ecd883ac4f8f.jpg",
+        "/portfolio-assets/dis-comfort-photo-4-7ec5ff9667e1a1e5.jpg",
+        "/portfolio-assets/dis-comfort-photo-5-269c2e9b4f3bc267.jpg",
+        "/portfolio-assets/dis-comfort-photo-6-5e32cc1733e4ec78.jpg",
+        "/portfolio-assets/dis-comfort-photo-7-2a7f41b094f82cc5.jpg",
+        "/portfolio-assets/dis-comfort-photo-9-9b21e3312a637fd1.jpg",
+        "/portfolio-assets/dis-comfort-photo-10-857802e7df38c271.jpg"
+      ],
+      "photoCredit": "Rachel Graham",
+      "isArchivalPlate": false,
+      "credits": [],
+      "productionTeamCredits": [
+        "Director - Marcos Descalzi",
+        "Stage Manager - Emma Walker",
+        "Scenic Designer - Hyunjeong Roh",
+        "Costume Designer - Merit Wiley",
+        "Lighting Designer - Jordan Hass",
+        "Sound Designer - Rebeka Betemedhin"
+      ],
+      "castCredits": [
+        "Kelsey",
+        "Oss",
+        "Anya",
+        "Hyunjeong Roh"
+      ],
+      "approachNote": "I helped devise and perform Dis/Comfort, and I designed the set for the piece. We began with Viewpoints, using movement to explore how women’s bodies are watched, judged, and shaped by other people’s expectations. As a scenic designer and performer, I was interested in how objects could make that pressure physical: mannequins gave us bodies we could rearrange, and a mirror brought the act of looking into the room. As the piece moved toward warmth and freedom, an ordinary conversation became a chance for the performers to be together on their own terms.",
+      "videoUrl": "",
+      "pressLinks": [],
+      "attachments": [],
+      "imageUrl": "/portfolio-assets/slide-6-3f68f123a6690f69.jpg"
+    },
+    {
+      "id": "work-1797031541429",
+      "title": "Believe",
+      "playwright": "",
+      "role": "Creator & Director",
+      "director": "",
+      "category": "Devised",
+      "venue": "University of Denver",
+      "location": "Denver, CO",
+      "year": "2026",
+      "galleryImages": [
+        "/portfolio-assets/believe-cover-44d2d194a54dc2f9.jpg"
+      ],
+      "photoCredit": "",
+      "isArchivalPlate": false,
+      "credits": [],
+      "productionTeamCredits": [
+        "Creator & Director - Hyunjeong Roh"
+      ],
+      "castCredits": [
+        "Ruby Gregorson",
+        "Luke Sewpersaud"
+      ],
+      "approachNote": "I began devising Believe with a surreal image: a red balloon looks into a mirror and sees a heavy stone. It made me think about how easily we can mistake self-doubt for a real limit and underestimate what we’re capable of. I carried that idea into the story of a bird who believes she can’t fly. I wanted her first leap to capture what it feels like to give yourself a chance before you know whether your wings will hold you.",
+      "videoUrl": "https://youtu.be/JMMkUfI-b8Y",
+      "pressLinks": [],
+      "attachments": [],
+      "imageUrl": "/portfolio-assets/believe-cover-44d2d194a54dc2f9.jpg"
+    },
+    {
+      "id": "work-1797032864351",
+      "title": "LIE 101",
+      "playwright": "",
+      "role": "Creator, Director, Choreographer, Designer & Performer",
+      "director": "",
+      "category": "Devised",
+      "venue": "Branksome Hall Asia",
+      "location": "Jeju, South Korea",
+      "year": "2017",
+      "galleryImages": [
+        "/portfolio-assets/lie-101-cover-4f18540f4b8a3a42.jpg"
+      ],
+      "photoCredit": "",
+      "isArchivalPlate": false,
+      "credits": [],
+      "productionTeamCredits": [
+        "Creator, Director, Choreographer, Designer & Performer - Hyunjeong Roh"
+      ],
+      "castCredits": [
+        "Solo Performer - Hyunjeong Roh"
+      ],
+      "approachNote": "I began LIE 101 with music from the film: The King and the Clown (왕의 남자) and a question about why we ask for the truth when we’re so ready to believe a more comfortable story. Drawing on my study of Simon McBurney and Complicité, I used recorded sound, live drumming, and physical movement to tell the story of a clown preparing for his final performance. I tested how a fade, an abrupt cut, or a stretch of silence could change the way the audience read the same movement. When a peer outside theatre told me she could feel the clown’s distress but had trouble following his situation,",
+      "videoUrl": "https://youtu.be/hFAzibDfNV0",
+      "pressLinks": [],
+      "attachments": [
+        {
+          "id": "att-1797033378224-0",
+          "name": "Research&Process&Reflection.pdf",
+          "url": "/portfolio-assets/research-devising-reflection-selected-pa-df60fdda7e3739ba.pdf",
+          "sizeLabel": "78 KB"
+        }
+      ],
+      "imageUrl": "/portfolio-assets/lie-101-cover-4f18540f4b8a3a42.jpg"
+    },
+    {
+      "id": "work-1797089153258",
+      "title": "Express Yourselves",
+      "playwright": "Devised by the ensemble",
+      "role": "Co-Creator, Co-Director, Co-Writer & Performer",
+      "director": "",
+      "category": "Devised",
+      "venue": "Branksome Hall Asia",
+      "location": "Jeju, South Korea",
+      "year": "2016",
+      "galleryImages": [
+        "/portfolio-assets/express-yourselves-photo-5-b1380b9088b983cf.jpg",
+        "/portfolio-assets/express-yourselves-cover-7f96b769490556ff.jpg",
+        "/portfolio-assets/express-yourselves-photo-2-39c784a72c16ab1b.jpg",
+        "/portfolio-assets/express-yourselves-photo-3-1af071da392380f4.jpg",
+        "/portfolio-assets/express-yourselves-photo-4-5d6dc39a538c38d0.jpg",
+        "/portfolio-assets/express-yourselves-photo-6-f88f18c0022c7eeb.jpg",
+        "/portfolio-assets/express-yourselves-photo-7-7e3064991aa670d3.jpg",
+        "/portfolio-assets/express-yourselves-photo-8-64fbcd1815757a52.jpg",
+        "/portfolio-assets/express-yourselves-photo-9-3466ddd589cdb77c.jpg",
+        "/portfolio-assets/express-yourselves-photo-10-98dc9be8f54efd90.jpg"
+      ],
+      "photoCredit": "Paula Mor",
+      "isArchivalPlate": false,
+      "credits": [],
+      "productionTeamCredits": [
+        "Co-Creators, Co-Directors & Co-Writers - Jungeun Christina Cho, Dayoung Lee, Sunmin Tina Park, Hyunjeong Roh, Hyunji Jenny Kim, Sunhee Cho, Eunbyeol Irene Shin"
+      ],
+      "castCredits": [
+        "Jungeun Christina Cho",
+        "Dayoung Lee",
+        "Sunmin Tina Park",
+        "Hyunjeong Roh",
+        "Hyunji Jenny Kim",
+        "Sunhee Cho",
+        "Eunbyeol Irene Shin"
+      ],
+      "approachNote": "We devised Express Yourselves for second graders who were learning about emotions in class. We turned the entire theatre building into an imaginary laboratory and invited the children to become visiting experts, helping a team of scientists with their experiments. Performers wore larval masks and used gesture and movement to embody different emotions, each facing a problem the children could help them work through. We built the performance around the children’s responses: they could ask questions, suggest what an emotion might do next, and see their ideas played out in front of them.",
+      "videoUrl": "",
+      "pressLinks": [],
+      "attachments": [
+        {
+          "id": "att-1797091334900-0",
+          "name": "Research+Development Process+Reflection (Selected).pdf",
+          "url": "/portfolio-assets/research-development-process-reflection--bd782fb514394ca6.pdf",
+          "sizeLabel": "9.0 MB"
+        }
+      ],
+      "imageUrl": "/portfolio-assets/express-yourselves-photo-5-b1380b9088b983cf.jpg"
+    },
+    {
+      "id": "work-1797032238300",
+      "title": "It's Coming",
+      "playwright": "",
+      "role": "Creator, Director & Author",
+      "director": "",
+      "category": "Devised",
+      "venue": "University of Denver",
+      "location": "Denver, CO",
+      "year": "2025",
+      "galleryImages": [],
+      "photoCredit": "",
+      "isArchivalPlate": false,
+      "credits": [],
+      "productionTeamCredits": [
+        "Creator, Director & Author - Hyunjeong Roh"
+      ],
+      "castCredits": [
+        "Matthew Spanton",
+        "Cami Wateska",
+        "Augustin Ocegueda"
+      ],
+      "approachNote": "I began devising It’s Coming with a question about how people live with the knowledge that death is coming. I used denial, anger, and acceptance as starting points for three performers, who each wrote lines from their character’s perspective. Drawing on Viewpoints, I gave each performer a different walking tempo and worked with them on how those rhythms could coexist in the room. As their lines began to overlap, each response kept its own pace, volume, and tone. At intervals, I brought all three performers back into unison to look up and say “It’s coming,” making death the one certainty they shared.",
+      "videoUrl": "https://youtu.be/cwUbSurk6-M",
+      "pressLinks": [],
+      "attachments": [
+        {
+          "id": "att-1797033485436-0",
+          "name": "Script.pdf",
+          "url": "/portfolio-assets/script-7382a5d2d6bc07a2.pdf",
+          "sizeLabel": "88 KB"
+        }
+      ]
+    },
+    {
+      "id": "work-1797033511572",
+      "title": "Shim-Cheong (심청)",
+      "playwright": "",
+      "role": "Creator, Director, Co-Choreographer & Performer",
+      "director": "",
+      "category": "Devised",
+      "venue": "Branksome Hall Asia",
+      "location": "Jeju, South Korea",
+      "year": "2015",
+      "galleryImages": [],
+      "photoCredit": "",
+      "isArchivalPlate": false,
+      "credits": [],
+      "productionTeamCredits": [
+        "Creator, Director, Co-Choreographer & Performer - Hyunjeong Roh",
+        "Co-Choreographer - Minju Alicia Kang",
+        "Co-Choreographer - Seonmin Won"
+      ],
+      "castCredits": [
+        "Hyunjeong Roh",
+        "Minju Alicia Kang",
+        "Seonmin Won"
+      ],
+      "approachNote": "I began with Simcheongjeon (심청전), a Korean folktale, and drew on Pina Bausch as I explored how to tell it through movement. As director, co-choreographer, and performer, I was interested in which parts of the story a physical image could carry. The folktale gave me the narrative, and the choreography gave me a way to share it with an audience through gesture and the relationships between bodies onstage.",
+      "videoUrl": "https://youtu.be/jjWnP8N84no",
+      "pressLinks": [],
+      "attachments": []
+    }
+  ],
+  "resumePdfUrl": "/portfolio-assets/hyunjeong-roh-resume-974213a274443441.pdf",
+  "resumePdfName": "Hyunjeong_Roh_Resume.pdf",
+  "snapshotVersion": 1797091433558
+}
