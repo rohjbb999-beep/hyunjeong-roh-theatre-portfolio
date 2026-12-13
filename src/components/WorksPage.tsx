@@ -666,15 +666,15 @@ function AttachmentPreviewModal({
       }}
     >
       <div
-        className={`${theme.surfaceBg} w-full max-w-5xl h-[88vh] flex flex-col border ${theme.border} shadow-2xl overflow-hidden`}
+        className={`${theme.surfaceBg} w-full max-w-5xl h-[88dvh] flex flex-col border ${theme.border} shadow-2xl overflow-hidden`}
         onClick={(e) => e.stopPropagation()}
       >
-        <div className={`flex items-center justify-between gap-4 px-5 py-3.5 border-b ${theme.border} bg-[#18191C]`}>
+        <div className={`flex shrink-0 items-center justify-between gap-2 px-3 py-3.5 sm:gap-4 sm:px-5 border-b ${theme.border} bg-[#18191C]`}>
           <div className="flex items-center gap-2.5 min-w-0">
             <FileText className="w-4 h-4 text-[#9CB6D1] shrink-0" />
             <p className="text-sm font-medium text-white truncate">{attachment.name}</p>
             {attachment.sizeLabel && (
-              <span className="font-mono text-[11px] text-[#868C96] shrink-0">
+              <span className="hidden sm:inline font-mono text-[11px] text-[#868C96] shrink-0">
                 {attachment.sizeLabel}
               </span>
             )}
@@ -700,7 +700,7 @@ function AttachmentPreviewModal({
           </div>
         </div>
 
-        <div className="flex-1 overflow-auto bg-[#0E0F11]">
+        <div className="min-h-0 flex-1 overflow-auto bg-[#0E0F11]">
           {isPdf ? (
             <PdfCanvasViewer url={attachment.url} fileName={attachment.name} />
           ) : isImage ? (

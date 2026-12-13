@@ -74,6 +74,20 @@ export default defineConfig(({mode}) => {
             fs.writeFileSync(distSnapshotPath, JSON.stringify(snapshot, null, 2));
             fs.closeSync(fs.openSync(path.join(distDir, '.nojekyll'), 'w'));
           }
+
+          if (isPages) {
+            const indexPath = path.join(distDir, 'index.html');
+            const html = fs.readFileSync(indexPath, 'utf8');
+            fs.writeFileSync(indexPath, html.replace('<head>', '<head>\n    <base href="./" />'));
+            for (const route of ['bio', 'works', 'resume', 'contact']) {
+              const routeDir = path.join(distDir, route);
+              fs.mkdirSync(routeDir, {recursive: true});
+              fs.writeFileSync(
+                path.join(routeDir, 'index.html'),
+                html.replace('<head>', '<head>\n    <base href="../" />')
+              );
+            }
+          }
         },
       },
     ],

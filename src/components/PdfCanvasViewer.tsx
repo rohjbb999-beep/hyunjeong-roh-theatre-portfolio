@@ -1,9 +1,7 @@
 import { ExternalLink, FileWarning, Loader2, ZoomIn, ZoomOut } from 'lucide-react';
-import * as pdfjsLib from 'pdfjs-dist';
-import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
+import type * as pdfjsLib from 'pdfjs-dist';
+import pdfWorkerUrl from 'pdfjs-dist/legacy/build/pdf.worker.min.mjs?url';
 import { useEffect, useRef, useState } from 'react';
-
-pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
 
 interface PdfCanvasViewerProps {
   url: string;
@@ -32,7 +30,7 @@ export function PdfCanvasViewer({ url, fileName }: PdfCanvasViewerProps) {
   useEffect(() => {
     let cancelled = false;
     let loadingTask: pdfjsLib.PDFDocumentLoadingTask | null = null;
-    let loadedDoc: pdfjsLib.PDFDocumentProxy | null = null;
+    const controller = new AbortController();
 
     setLoading(true);
     setError(null);
@@ -42,7 +40,7 @@ export function PdfCanvasViewer({ url, fileName }: PdfCanvasViewerProps) {
 
     async function loadPdf() {
       try {
-        const response = await fetch(url);
+        const response = await fetch(url, { signal: controller.signal });
         const contentType = (response.headers.get('content-type') || '').toLowerCase();
         if (!response.ok || contentType.includes('text/html')) {
           if (!cancelled) {
@@ -74,13 +72,12 @@ export function PdfCanvasViewer({ url, fileName }: PdfCanvasViewerProps) {
           return;
         }
 
-        loadingTask = pdfjsLib.getDocument({ data: bytes });
+        const pdfjs = await import('pdfjs-dist/legacy/build/pdf.mjs');
+        if (cancelled) return;
+        pdfjs.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
+        loadingTask = pdfjs.getDocument({ data: bytes });
         const doc = await loadingTask.promise;
-        if (cancelled) {
-          void doc.cleanup();
-          return;
-        }
-        loadedDoc = doc;
+        if (cancelled) return;
         setPdfDoc(doc);
         setNumPages(doc.numPages);
         setLoading(false);
@@ -96,11 +93,9 @@ export function PdfCanvasViewer({ url, fileName }: PdfCanvasViewerProps) {
 
     return () => {
       cancelled = true;
+      controller.abort();
       if (loadingTask) {
         void loadingTask.destroy();
-      }
-      if (loadedDoc) {
-        void loadedDoc.cleanup();
       }
     };
   }, [url]);
@@ -117,7 +112,7 @@ export function PdfCanvasViewer({ url, fileName }: PdfCanvasViewerProps) {
             : `${numPages} ${numPages === 1 ? 'page' : 'pages'}`}
         </span>
         <div className="flex items-center gap-2">
-          {!url.startsWith('data:') && !error && !loading && (
+          {!url.startsWith('data:') && !isMissingFile && (
             <a
               href={url}
               target="_blank"
@@ -125,7 +120,7 @@ export function PdfCanvasViewer({ url, fileName }: PdfCanvasViewerProps) {
               className="inline-flex items-center gap-1 px-2 py-1 text-[11px] rounded hover:bg-white/10 text-[#C2C6CE] hover:text-white transition-colors mr-1"
             >
               <ExternalLink className="w-3 h-3" />
-              <span className="hidden sm:inline">Open Tab</span>
+              <span>Open PDF</span>
             </a>
           )}
           <button
@@ -151,7 +146,7 @@ export function PdfCanvasViewer({ url, fileName }: PdfCanvasViewerProps) {
       </div>
 
       {/* Scrollable Pages Area */}
-      <div ref={containerRef} className="flex-1 overflow-auto p-4 md:p-6">
+      <div ref={containerRef} className="min-h-0 flex-1 overflow-auto p-4 md:p-6">
         {loading && (
           <div className="h-full flex flex-col items-center justify-center gap-3 text-xs text-[#9EA4AE]">
             <Loader2 className="w-6 h-6 animate-spin text-[#9CB6D1]" />
@@ -167,7 +162,7 @@ export function PdfCanvasViewer({ url, fileName }: PdfCanvasViewerProps) {
         )}
 
         {pdfDoc && !loading && !error && (
-          <div className="flex flex-col items-center gap-5">
+          <div className="flex w-max min-w-full flex-col items-center gap-5">
             {Array.from({ length: numPages }, (_, idx) => (
               <PdfPageCanvas
                 key={`${idx + 1}-${zoom}`}
@@ -197,7 +192,8 @@ function PdfPageCanvas({
 }) {
   const wrapperRef = useRef<HTMLDivElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
-  const [shouldRender, setShouldRender] = useState(pageNumber <= 3);
+  const [shouldRender, setShouldRender] = useState(pageNumber === 1);
+  const [renderFailed, setRenderFailed] = useState(false);
 
   useEffect(() => {
     if (shouldRender) return;
@@ -232,32 +228,38 @@ function PdfPageCanvas({
         const canvas = canvasRef.current;
         if (!canvas) return;
 
-        const availableWidth = Math.max(
-          320,
-          Math.min(860, (containerRef.current?.clientWidth || 840) - 48)
+        const container = containerRef.current;
+        const padding = container ? window.getComputedStyle(container) : null;
+        const availableWidth = Math.min(
+          860,
+          (container?.clientWidth || 840) -
+            (padding ? parseFloat(padding.paddingLeft) + parseFloat(padding.paddingRight) : 0) - 2
         );
         const baseViewport = page.getViewport({ scale: 1 });
         const fitScale = (availableWidth / baseViewport.width) * zoom;
-        const outputScale = Math.min(window.devicePixelRatio || 1, 2);
-
         const viewport = page.getViewport({ scale: fitScale });
+        const outputScale = Math.min(
+          window.devicePixelRatio || 1,
+          2,
+          Math.sqrt(4_000_000 / (viewport.width * viewport.height))
+        );
         canvas.width = Math.floor(viewport.width * outputScale);
         canvas.height = Math.floor(viewport.height * outputScale);
         canvas.style.width = `${Math.floor(viewport.width)}px`;
         canvas.style.height = `${Math.floor(viewport.height)}px`;
 
         const ctx = canvas.getContext('2d');
-        if (!ctx) return;
+        if (!ctx) throw new Error('Canvas unavailable');
 
-        ctx.setTransform(outputScale, 0, 0, outputScale, 0, 0);
         renderTask = page.render({
           canvas,
           canvasContext: ctx,
-          viewport
+          viewport,
+          transform: [outputScale, 0, 0, outputScale, 0, 0]
         });
         await renderTask.promise;
       } catch {
-        // ignore cancelled render tasks
+        if (!cancelled) setRenderFailed(true);
       }
     }
 
@@ -276,7 +278,11 @@ function PdfPageCanvas({
       ref={wrapperRef}
       className="shadow-xl border border-[#24262A] bg-white min-h-[240px] flex items-center justify-center"
     >
-      <canvas ref={canvasRef} className="block" />
+      {renderFailed ? (
+        <p className="max-w-64 p-4 text-center text-xs text-black">
+          Page {pageNumber} could not be previewed. Use Open PDF or Download.
+        </p>
+      ) : <canvas ref={canvasRef} className="block" />}
     </div>
   );
 }

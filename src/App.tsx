@@ -23,14 +23,7 @@ import {
   syncPortfolioSnapshotToServer
 } from './utils/portfolioStorage';
 import { CHARCOAL_THEME } from './utils/themeTokens';
-
-function getInitialPage(): PageId {
-  const hash = window.location.hash.replace('#', '') as PageId;
-  if (['home', 'bio', 'works', 'resume', 'contact'].includes(hash)) {
-    return hash;
-  }
-  return 'home';
-}
+import { getCurrentPage, pageUrl, replaceLegacyRoute } from './utils/portfolioRoutes';
 
 function hasCustomizations(saved: Partial<PortfolioData> | null): boolean {
   if (!saved) return false;
@@ -143,7 +136,7 @@ function mergeSavedPortfolio(parsed: Partial<PortfolioData>): PortfolioData {
 }
 
 export default function App() {
-  const [activePage, setActivePage] = useState<PageId>(getInitialPage);
+  const [activePage, setActivePage] = useState<PageId>(getCurrentPage);
   const [selectedWorkId, setSelectedWorkId] = useState<string | null>(null);
   const [customizeOpen, setCustomizeOpen] = useState(false);
   const [editingWorkId, setEditingWorkId] = useState<string | null>(null);
@@ -242,17 +235,25 @@ export default function App() {
   );
 
   useEffect(() => {
-    const onHashChange = () => {
-      setActivePage(getInitialPage());
+    const onLocationChange = () => {
+      replaceLegacyRoute();
+      setActivePage(getCurrentPage());
+      setSelectedWorkId(null);
     };
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
+    replaceLegacyRoute();
+    window.addEventListener('popstate', onLocationChange);
+    window.addEventListener('hashchange', onLocationChange);
+    return () => {
+      window.removeEventListener('popstate', onLocationChange);
+      window.removeEventListener('hashchange', onLocationChange);
+    };
   }, []);
 
   const handleNavigate = (page: PageId) => {
     setActivePage(page);
     setSelectedWorkId(null);
-    window.location.hash = page === 'home' ? '' : page;
+    const url = pageUrl(page);
+    if (window.location.pathname !== url.pathname) window.history.pushState(null, '', url);
   };
 
   const handleReset = () => {

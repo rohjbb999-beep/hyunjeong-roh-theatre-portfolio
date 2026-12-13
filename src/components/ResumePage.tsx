@@ -102,14 +102,26 @@ export function ResumePage({ data, theme }: ResumePageProps) {
           </p>
         </div>
 
-        <button
-          type="button"
-          onClick={handleDownloadPdf}
-          className={`inline-flex items-center gap-2 px-5 py-2.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 self-start sm:self-auto cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 ${theme.buttonBg} ${theme.buttonText}`}
-        >
-          <Download className="w-4 h-4" />
-          <span>{downloadedNotice ? 'PDF Downloaded' : 'Download PDF'}</span>
-        </button>
+        <div className="flex flex-wrap items-center gap-3">
+          {data.resumePdfUrl && !data.resumePdfUrl.startsWith('data:') && (
+            <a
+              href={data.resumePdfUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`px-4 py-2.5 text-xs font-medium rounded-md border ${theme.border} ${theme.textPrimary}`}
+            >
+              Open PDF
+            </a>
+          )}
+          <button
+            type="button"
+            onClick={handleDownloadPdf}
+            className={`inline-flex items-center gap-2 px-5 py-2.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 self-start sm:self-auto cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 ${theme.buttonBg} ${theme.buttonText}`}
+          >
+            <Download className="w-4 h-4" />
+            <span>{downloadedNotice ? 'PDF Downloaded' : 'Download PDF'}</span>
+          </button>
+        </div>
       </div>
 
       <CreditGroup

@@ -1,5 +1,6 @@
 import { PortfolioData } from '../types/portfolio';
 import { optimizeDataUrlIfLargeImage } from './imageOptimize';
+import { portfolioBase } from './portfolioRoutes';
 
 const DB_NAME = 'hyunjeong_roh_portfolio_db';
 const DB_VERSION = 1;
@@ -54,13 +55,19 @@ export async function loadSavedPortfolio(): Promise<Partial<PortfolioData> | nul
 
 export async function loadPublishedSnapshot(): Promise<Partial<PortfolioData> | null> {
   try {
-    const res = await fetch(`${import.meta.env.BASE_URL}portfolio-snapshot.json?t=${Date.now()}`, {
+    const snapshotUrl = new URL('portfolio-snapshot.json', portfolioBase);
+    snapshotUrl.searchParams.set('t', Date.now().toString());
+    const res = await fetch(snapshotUrl, {
       cache: 'no-store'
     });
     if (!res.ok) return null;
     const contentType = res.headers.get('content-type') || '';
     if (!contentType.includes('application/json')) return null;
-    const json = (await res.json()) as Partial<PortfolioData>;
+    const json = JSON.parse(await res.text(), (_key, value) =>
+      typeof value === 'string' && value.startsWith('./portfolio-assets/')
+        ? new URL(value, portfolioBase).href
+        : value
+    ) as Partial<PortfolioData>;
     if (!json || typeof json !== 'object' || !Array.isArray(json.works)) return null;
     return json;
   } catch {
